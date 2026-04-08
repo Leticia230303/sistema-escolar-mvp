@@ -4,4 +4,4 @@ CREATE TABLE aluno (
     email VARCHAR(100) NOT NULL,
     cpf VARCHAR(14) NOT NULL,
     data_nascimento DATE
-);
+);scope, 
